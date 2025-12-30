@@ -1,0 +1,5 @@
+{
+  "name": "26c-Circuit Breaker Explorer",
+  "description": "An interactive educational tool explaining the Circuit Breaker design pattern in distributed systems.",
+  "requestFramePermissions": []
+}
